@@ -1,0 +1,16 @@
+,SHAP xgb__class_weight,SHAP lgbm__undersampling,|coef| standardisé logreg__class_weight
+V4,1,2,1
+V14,2,1,2
+V12,3,3,3
+V11,4,9,20
+V1,5,21,21
+V10,6,4,9
+V8,7,5,6
+V7,8,12,35
+V24,9,19,13
+log_amount,10,29,19
+V19,11,17,32
+V22,12,10,10
+amount_vs_rolling_mean,13,11,4
+V21,14,16,29
+V18,15,14,26

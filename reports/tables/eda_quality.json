@@ -1,0 +1,12 @@
+{
+  "n_rows": 284807,
+  "n_missing": 0,
+  "n_duplicated_rows": 1081,
+  "n_fraud": 492,
+  "fraud_rate": 0.001727485630620034,
+  "n_amount_zero": 1825,
+  "period_hours": 47.99777777777778,
+  "max_abs_corr_between_pca": 2.321486470875369e-14,
+  "n_rows_in_duplicate_groups": 1854,
+  "n_fraud_in_duplicates": 32
+}

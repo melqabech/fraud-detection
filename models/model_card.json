@@ -1,0 +1,10 @@
+{
+  "model_key": "xgb__class_weight",
+  "thresholds": {
+    "cout_minimal_robuste": 0.9734628377703073,
+    "cout_minimal_brut": 0.9734628377703073,
+    "f1_max": 0.9783058762550354,
+    "budget_0.1%": 0.7588693499565125,
+    "blocage_precision97": 0.9926530122756958
+  }
+}

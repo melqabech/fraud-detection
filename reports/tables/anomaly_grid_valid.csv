@@ -1,0 +1,16 @@
+model,params,valid_pr_auc,seconds
+isolation_forest,"{'n_estimators': 200, 'max_samples': 256}",0.020716793539093985,1.2
+isolation_forest,"{'n_estimators': 200, 'max_samples': 2048}",0.029392201020676814,1.8
+isolation_forest,"{'n_estimators': 500, 'max_samples': 256}",0.022089141861316552,2.5
+isolation_forest,"{'n_estimators': 500, 'max_samples': 2048}",0.02785630579765114,4.6
+lof,{'n_neighbors': 20},0.23470670223535925,5.0
+lof,{'n_neighbors': 50},0.1542804019583241,5.4
+lof,{'n_neighbors': 150},0.06355212150827026,7.6
+ocsvm,"{'nu': 0.005, 'gamma': 'scale'}",0.03333145318076196,2.2
+ocsvm,"{'nu': 0.005, 'gamma': 0.01}",0.03128515066219811,1.4
+ocsvm,"{'nu': 0.02, 'gamma': 'scale'}",0.03304487683405656,2.3
+ocsvm,"{'nu': 0.02, 'gamma': 0.01}",0.029108736340762116,1.7
+autoencoder,"{'hidden': (16, 8, 16), 'alpha': 0.0001}",0.04742562181304598,16.7
+autoencoder,"{'hidden': (16, 8, 16), 'alpha': 0.01}",0.04759636161188342,14.3
+autoencoder,"{'hidden': (24, 12, 24), 'alpha': 0.0001}",0.08047961364791012,16.6
+autoencoder,"{'hidden': (24, 12, 24), 'alpha': 0.01}",0.11163356349170186,16.3
